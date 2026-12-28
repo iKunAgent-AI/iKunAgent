@@ -1,16 +1,16 @@
 ---
 name: Bug Report / 问题反馈
-about: Report a client, overlay, or inference issue / 反馈客户端、HUD 或推理异常
+about: Report a client, UI, or inference issue / 反馈客户端、界面或推理异常
 title: "[Bug] "
 labels: bug
 ---
 
-> **Privacy Reminder / 隐私提醒**：Please remove or mask your `iKun Key`, game account ID, and order number before submitting. / 提交前请遮蔽或删除您的 Key、游戏账号与订单号。
+> **Privacy Reminder / 隐私提醒**：Please remove or mask your `iKun Key`, account ID, and order number before submitting. / 提交前请遮蔽或删除您的 Key、账号信息与订单号。
 
 ### Environment / 运行环境
 - **OS / 系统**：(e.g. Windows 11 x64 / Android 15 ARM64)
 - **iKunAgent Version / 客户端版本**：
-- **Game Platform / 游戏平台**：(Mahjong Soul / Riichi City / Tenhou / HoloJong / iKunMahjong)
+- **Practice Mode / 练习模式**：(iKunMahjong / Replay / Other)
 - **Mode & Model / 赛制与模型**：(e.g. 4P · Manifold 3 / 3P · Manout 1)
 
 ### Description / 问题描述
